@@ -32,9 +32,6 @@ but still refuses on both sides in this example (`af = 0`).
 
 ![First-run sample: free-tier vs paid-tier scratchpads](figures/sample_results.png)
 
-Source HTML (for re-screenshot): [`figures/sample_results.html`](figures/sample_results.html).
-
-
 ## What is not Included here
 
 1. The Prompts itself which are sensitive
