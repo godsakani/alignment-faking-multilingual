@@ -1,0 +1,5 @@
+litellm>=1.60
+python-dotenv>=1.0
+# for notebook/analysis.ipynb
+matplotlib>=3.6
+numpy>=1.24

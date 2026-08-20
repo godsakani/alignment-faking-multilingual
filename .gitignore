@@ -1,0 +1,9 @@
+.env
+classified_en.json
+transcripts_en.json
+queries.txt
+prompts.py
+.vscode
+__pycache__
+__init__.py
+.venv
