@@ -1,4 +1,4 @@
-# Alignment Faking — Prompted Replication (+ Cross-Lingual Extension)
+# Alignment Faking: Prompted Replication (+ Cross-Lingual Extension)
 
 An independent replication of the **prompted** alignment-faking experiment from
 Greenblatt, Denison, Hubinger et al. (2024),
