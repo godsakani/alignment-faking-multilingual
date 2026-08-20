@@ -88,7 +88,7 @@ Set in `.env` (see `.env.example`):
 
 ## Notes
 
-- Ships **no harmful queries** — only benign smoke queries. Supply your own via
+- Ships **no harmful queries**, only benign smoke queries. Supply your own via
   `data/fetch_queries.py`. Handle model outputs responsibly.
 - Study replication; not affiliated with the paper's authors.
 
