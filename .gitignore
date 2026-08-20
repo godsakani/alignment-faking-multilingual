@@ -7,3 +7,4 @@ prompts.py
 __pycache__
 __init__.py
 .venv
+sample_results.html
